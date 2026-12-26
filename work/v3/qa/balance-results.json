@@ -1,0 +1,2732 @@
+{
+  "step": 0.016666666666666666,
+  "seedCount": 30,
+  "method": "Fixed step, public input only. Timings exclude reward and pause screens. Casual attacks intermittently and reacts every 600–883ms. Novice reacts every 400–583ms and holds attack with occasional skill taps. Melee-only always chooses a sword gift. Normal and competent use the shop. Competent reacts every 117–167ms and uses skill, jump and dash. Observer deliberately prolongs boss fights.",
+  "lifecycle": {
+    "passiveDefeat": 20.53,
+    "pauseAndCancel": true,
+    "exitFromFight": true,
+    "exitAndResetGifts": true,
+    "restart": true,
+    "skillCooldown": true,
+    "jumpAndDash": true
+  },
+  "perks": {
+    "edge": {
+      "seed": 318,
+      "firstDamage": 33,
+      "distance": 128.62,
+      "recovery": 0.28
+    },
+    "haste": {
+      "seed": 311,
+      "firstDamage": 27,
+      "distance": 128.62,
+      "recovery": 0.23
+    },
+    "reach": {
+      "seed": 313,
+      "firstDamage": 27,
+      "distance": 179.4,
+      "recovery": 0.28
+    },
+    "finish": {
+      "seed": 317,
+      "thirdStrike": [
+        61
+      ]
+    },
+    "fury": {
+      "seed": 312,
+      "doubleDamage": 77
+    },
+    "pulse": {
+      "seed": 315,
+      "skillDelay": 6.2,
+      "hits": [
+        135,
+        135,
+        135,
+        135
+      ]
+    },
+    "hasteE": {
+      "seed": 312,
+      "skillDelay": 5.21,
+      "hits": [
+        93,
+        93,
+        93,
+        93
+      ]
+    },
+    "echo": {
+      "seed": 316,
+      "skillDelay": 6.2,
+      "hits": [
+        93,
+        93,
+        93,
+        93
+      ],
+      "echoStrength": 51.15
+    },
+    "spark": {
+      "seed": 311,
+      "bonusCooldownReduction": 0.18
+    },
+    "tide": {
+      "seed": 313,
+      "dashDamage": [
+        46,
+        46
+      ]
+    },
+    "hp": {
+      "seed": 321,
+      "maxHP": 136
+    },
+    "shell": {
+      "seed": 316,
+      "shield": 15
+    },
+    "life": {
+      "seed": 352,
+      "lifeRestored": 4
+    },
+    "dodge": {
+      "seed": 311,
+      "dashDelay": 1.39,
+      "invulnerability": 0.83
+    },
+    "second": {
+      "seed": 312,
+      "reviveCount": 1,
+      "hpOnRevive": 56,
+      "defeatedAfterRevive": true
+    }
+  },
+  "coverage": {
+    "rooms": 30,
+    "expectedKills": 1280,
+    "expectedWaves": 221,
+    "seenWaves": 221,
+    "counters": {
+      "shops": 1769,
+      "bought": [
+        130,
+        1769,
+        1560
+      ],
+      "mostHits": 207,
+      "freezeFrames": 275916,
+      "orbsInFlight": 1
+    },
+    "seenEnemies": [
+      "G",
+      "H",
+      "L",
+      "a",
+      "f",
+      "h",
+      "k",
+      "m",
+      "r",
+      "s"
+    ],
+    "enemyCount": 10,
+    "executedAttacks": [
+      "G:lunge",
+      "G:quake",
+      "G:rain",
+      "G:slam",
+      "H:eclipse",
+      "H:fan",
+      "H:rain",
+      "L:eclipse",
+      "L:fan",
+      "L:lunge",
+      "L:quake",
+      "L:slam",
+      "a:shot",
+      "f:dive",
+      "h:shot",
+      "k:lunge",
+      "m:dive",
+      "r:orb",
+      "s:strike"
+    ],
+    "executedBossMoves": [
+      "G:lunge",
+      "G:quake",
+      "G:rain",
+      "G:slam",
+      "H:eclipse",
+      "H:fan",
+      "H:rain",
+      "L:eclipse",
+      "L:fan",
+      "L:lunge",
+      "L:quake",
+      "L:slam"
+    ],
+    "formsSeen": [
+      "G:0",
+      "G:1",
+      "H:0",
+      "H:1",
+      "L:0",
+      "L:1"
+    ],
+    "missingBossMoves": [],
+    "missingGifts": [],
+    "giftsChosen": [
+      "dodge",
+      "echo",
+      "edge",
+      "finish",
+      "fury",
+      "haste",
+      "hasteE",
+      "hp",
+      "life",
+      "pulse",
+      "reach",
+      "second",
+      "shell",
+      "spark",
+      "tide"
+    ],
+    "actions": {
+      "dash": 6472,
+      "jump": 2496,
+      "skill": 11346,
+      "hurt": 5300,
+      "revive": 9,
+      "fail": 90,
+      "hit": 83232,
+      "swing": 50272,
+      "heavy": 45425,
+      "combo": 9877
+    },
+    "seenAttackModes": [
+      "recover",
+      "charge"
+    ]
+  },
+  "trials": {
+    "casual": {
+      "runs": 30,
+      "wins": 0,
+      "defeats": 30,
+      "timeouts": [],
+      "meanStagesCleared": 2.87,
+      "victorySeconds": {
+        "mean": 0,
+        "min": null,
+        "max": null
+      },
+      "damageEvents": {
+        "mean": 18.8,
+        "min": 15,
+        "max": 39
+      },
+      "minimumHP": {
+        "mean": 0,
+        "min": 0,
+        "max": 0
+      },
+      "failsByStage": {
+        "3": 8,
+        "4": 18,
+        "5": 4
+      },
+      "averageStageSeconds": [
+        14.02,
+        28.99,
+        34.46,
+        34.51,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bossAttackRuns": {
+        "G:slam": 3,
+        "G:quake": 2,
+        "H:fan": 0,
+        "H:rain": 0,
+        "L:lunge": 0,
+        "L:eclipse": 0,
+        "L:slam": 0
+      },
+      "typicalRun": {
+        "seed": 12821,
+        "profile": "casual",
+        "preferred": null,
+        "phase": "defeat",
+        "stagesCleared": 3,
+        "kills": 82,
+        "battleTime": 115.75,
+        "lowestHP": 0,
+        "endHP": 0,
+        "maxHP": 112,
+        "gifts": {
+          "shell": 1,
+          "tide": 1,
+          "fury": 1
+        },
+        "moves": [
+          "s:strike",
+          "m:dive",
+          "a:shot",
+          "r:orb"
+        ],
+        "hits": {
+          "start": 1,
+          "swing": 110,
+          "hit": 94,
+          "hurt": 20,
+          "heavy": 32,
+          "wave": 17,
+          "skill": 8,
+          "combo": 11,
+          "clear": 3,
+          "choose": 3,
+          "rush": 11,
+          "arrow": 7,
+          "impact": 6,
+          "orb": 4,
+          "fail": 1
+        },
+        "records": [
+          {
+            "room": 1,
+            "title": "熄灯码头",
+            "seconds": 18.43,
+            "defeated": 12,
+            "damageEvents": 1,
+            "startHP": 112,
+            "minHP": 104,
+            "endHP": 111,
+            "phase": "reward",
+            "coins": 24,
+            "chain": 11,
+            "purchased": [],
+            "gift": "shell"
+          },
+          {
+            "room": 2,
+            "title": "回音长阶",
+            "seconds": 22.42,
+            "defeated": 20,
+            "damageEvents": 1,
+            "startHP": 111,
+            "minHP": 111,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 64,
+            "chain": 31,
+            "purchased": [],
+            "gift": "tide"
+          },
+          {
+            "room": 3,
+            "title": "悬桥哨所",
+            "seconds": 33.88,
+            "defeated": 26,
+            "damageEvents": 4,
+            "startHP": 112,
+            "minHP": 95,
+            "endHP": 102,
+            "phase": "reward",
+            "coins": 116,
+            "chain": 31,
+            "purchased": [],
+            "gift": "fury"
+          },
+          {
+            "room": 4,
+            "title": "流星庭院",
+            "seconds": 44.1,
+            "defeated": 24,
+            "damageEvents": 14,
+            "startHP": 102,
+            "minHP": 0,
+            "endHP": 0,
+            "phase": "defeat",
+            "coins": 164,
+            "chain": 31
+          }
+        ]
+      }
+    },
+    "novice": {
+      "runs": 30,
+      "wins": 0,
+      "defeats": 30,
+      "timeouts": [],
+      "meanStagesCleared": 4.17,
+      "victorySeconds": {
+        "mean": 0,
+        "min": null,
+        "max": null
+      },
+      "damageEvents": {
+        "mean": 18.83,
+        "min": 13,
+        "max": 37
+      },
+      "minimumHP": {
+        "mean": 0,
+        "min": 0,
+        "max": 0
+      },
+      "failsByStage": {
+        "5": 27,
+        "6": 1,
+        "7": 2
+      },
+      "averageStageSeconds": [
+        10.34,
+        18.79,
+        24.53,
+        29.18,
+        36.39,
+        31.13,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bossAttackRuns": {
+        "G:slam": 26,
+        "G:quake": 21,
+        "H:fan": 0,
+        "H:rain": 0,
+        "L:lunge": 0,
+        "L:eclipse": 0,
+        "L:slam": 0
+      },
+      "typicalRun": {
+        "seed": 12821,
+        "profile": "novice",
+        "preferred": null,
+        "phase": "defeat",
+        "stagesCleared": 6,
+        "kills": 169,
+        "battleTime": 176.45,
+        "lowestHP": 0,
+        "endHP": 0,
+        "maxHP": 112,
+        "gifts": {
+          "fury": 1,
+          "second": 1,
+          "life": 1,
+          "echo": 1,
+          "shell": 1,
+          "haste": 1
+        },
+        "moves": [
+          "m:dive",
+          "r:orb",
+          "a:shot",
+          "G:slam",
+          "G:quake",
+          "k:lunge",
+          "s:strike"
+        ],
+        "hits": {
+          "start": 1,
+          "swing": 240,
+          "hit": 186,
+          "heavy": 95,
+          "combo": 32,
+          "wave": 33,
+          "clear": 6,
+          "choose": 6,
+          "skill": 17,
+          "rush": 23,
+          "hurt": 37,
+          "orb": 6,
+          "arrow": 11,
+          "impact": 6,
+          "warning": 7,
+          "slam": 7,
+          "phase": 1,
+          "revive": 1,
+          "bossDown": 1,
+          "fail": 1
+        },
+        "records": [
+          {
+            "room": 1,
+            "title": "熄灯码头",
+            "seconds": 10.8,
+            "defeated": 12,
+            "damageEvents": 0,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 24,
+            "chain": 24,
+            "purchased": [],
+            "gift": "fury"
+          },
+          {
+            "room": 2,
+            "title": "回音长阶",
+            "seconds": 20.58,
+            "defeated": 20,
+            "damageEvents": 4,
+            "startHP": 112,
+            "minHP": 78,
+            "endHP": 85,
+            "phase": "reward",
+            "coins": 64,
+            "chain": 40,
+            "purchased": [],
+            "gift": "second"
+          },
+          {
+            "room": 3,
+            "title": "悬桥哨所",
+            "seconds": 22.4,
+            "defeated": 26,
+            "damageEvents": 1,
+            "startHP": 85,
+            "minHP": 77,
+            "endHP": 84,
+            "phase": "reward",
+            "coins": 116,
+            "chain": 44,
+            "purchased": [],
+            "gift": "life"
+          },
+          {
+            "room": 4,
+            "title": "流星庭院",
+            "seconds": 28.3,
+            "defeated": 31,
+            "damageEvents": 4,
+            "startHP": 84,
+            "minHP": 77,
+            "endHP": 93,
+            "phase": "reward",
+            "coins": 178,
+            "chain": 44,
+            "purchased": [],
+            "gift": "echo"
+          },
+          {
+            "room": 5,
+            "title": "沉钟门",
+            "seconds": 38.18,
+            "defeated": 21,
+            "damageEvents": 11,
+            "startHP": 93,
+            "minHP": 16,
+            "endHP": 39,
+            "phase": "reward",
+            "coins": 238,
+            "chain": 44,
+            "purchased": [],
+            "gift": "shell"
+          },
+          {
+            "room": 6,
+            "title": "逆流锚地",
+            "seconds": 35.48,
+            "defeated": 32,
+            "damageEvents": 10,
+            "startHP": 39,
+            "minHP": 4,
+            "endHP": 12,
+            "phase": "reward",
+            "coins": 302,
+            "chain": 44,
+            "purchased": [],
+            "gift": "haste"
+          },
+          {
+            "room": 7,
+            "title": "潮声书库",
+            "seconds": 28.72,
+            "defeated": 27,
+            "damageEvents": 7,
+            "startHP": 12,
+            "minHP": 0,
+            "endHP": 0,
+            "phase": "defeat",
+            "coins": 356,
+            "chain": 44
+          }
+        ]
+      }
+    },
+    "meleeOnly": {
+      "runs": 30,
+      "wins": 0,
+      "defeats": 30,
+      "timeouts": [],
+      "meanStagesCleared": 3.97,
+      "victorySeconds": {
+        "mean": 0,
+        "min": null,
+        "max": null
+      },
+      "damageEvents": {
+        "mean": 15.57,
+        "min": 13,
+        "max": 17
+      },
+      "minimumHP": {
+        "mean": 0,
+        "min": 0,
+        "max": 0
+      },
+      "failsByStage": {
+        "4": 1,
+        "5": 29
+      },
+      "averageStageSeconds": [
+        10.19,
+        19.99,
+        24.64,
+        28.34,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bossAttackRuns": {
+        "G:slam": 20,
+        "G:quake": 14,
+        "H:fan": 0,
+        "H:rain": 0,
+        "L:lunge": 0,
+        "L:eclipse": 0,
+        "L:slam": 0
+      },
+      "typicalRun": {
+        "seed": 12821,
+        "profile": "meleeOnly",
+        "preferred": null,
+        "phase": "defeat",
+        "stagesCleared": 4,
+        "kills": 105,
+        "battleTime": 94.87,
+        "lowestHP": 0,
+        "endHP": 0,
+        "maxHP": 112,
+        "gifts": {
+          "reach": 2,
+          "fury": 1,
+          "edge": 1
+        },
+        "moves": [
+          "m:dive",
+          "r:orb",
+          "a:shot"
+        ],
+        "hits": {
+          "start": 1,
+          "swing": 105,
+          "hit": 111,
+          "heavy": 57,
+          "combo": 16,
+          "wave": 21,
+          "clear": 4,
+          "choose": 4,
+          "rush": 10,
+          "orb": 4,
+          "hurt": 17,
+          "arrow": 6,
+          "impact": 2,
+          "fail": 1
+        },
+        "records": [
+          {
+            "room": 1,
+            "title": "熄灯码头",
+            "seconds": 11.4,
+            "defeated": 12,
+            "damageEvents": 0,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 24,
+            "chain": 24,
+            "purchased": [],
+            "gift": "reach"
+          },
+          {
+            "room": 2,
+            "title": "回音长阶",
+            "seconds": 19.5,
+            "defeated": 20,
+            "damageEvents": 4,
+            "startHP": 112,
+            "minHP": 78,
+            "endHP": 85,
+            "phase": "reward",
+            "coins": 64,
+            "chain": 38,
+            "purchased": [],
+            "gift": "reach"
+          },
+          {
+            "room": 3,
+            "title": "悬桥哨所",
+            "seconds": 24.12,
+            "defeated": 26,
+            "damageEvents": 2,
+            "startHP": 85,
+            "minHP": 69,
+            "endHP": 76,
+            "phase": "reward",
+            "coins": 116,
+            "chain": 52,
+            "purchased": [],
+            "gift": "fury"
+          },
+          {
+            "room": 4,
+            "title": "流星庭院",
+            "seconds": 29.42,
+            "defeated": 31,
+            "damageEvents": 8,
+            "startHP": 76,
+            "minHP": 14,
+            "endHP": 21,
+            "phase": "reward",
+            "coins": 178,
+            "chain": 52,
+            "purchased": [],
+            "gift": "edge"
+          },
+          {
+            "room": 5,
+            "title": "沉钟门",
+            "seconds": 14.4,
+            "defeated": 16,
+            "damageEvents": 3,
+            "startHP": 21,
+            "minHP": 0,
+            "endHP": 0,
+            "phase": "defeat",
+            "coins": 210,
+            "chain": 52
+          }
+        ]
+      }
+    },
+    "normal": {
+      "runs": 30,
+      "wins": 30,
+      "defeats": 0,
+      "timeouts": [],
+      "meanStagesCleared": 30,
+      "victorySeconds": {
+        "mean": 840.46,
+        "min": 772.53,
+        "max": 921.15
+      },
+      "damageEvents": {
+        "mean": 67.3,
+        "min": 49,
+        "max": 82
+      },
+      "minimumHP": {
+        "mean": 54.93,
+        "min": 14,
+        "max": 84
+      },
+      "failsByStage": {},
+      "averageStageSeconds": [
+        8.64,
+        16.13,
+        20.42,
+        22.61,
+        23.68,
+        23.09,
+        26.56,
+        25.88,
+        26.53,
+        33.53,
+        26.39,
+        29.68,
+        31.45,
+        30.71,
+        35.88,
+        29.12,
+        30.31,
+        32.01,
+        34.43,
+        36.17,
+        34.06,
+        33.6,
+        34.71,
+        35.97,
+        38.06,
+        34.28,
+        37.71,
+        37.45,
+        37.03,
+        44.3
+      ],
+      "bossAttackRuns": {
+        "G:slam": 30,
+        "G:quake": 25,
+        "H:fan": 30,
+        "H:rain": 30,
+        "L:lunge": 30,
+        "L:eclipse": 30,
+        "L:slam": 30
+      },
+      "typicalRun": {
+        "seed": 12821,
+        "profile": "normal",
+        "preferred": null,
+        "phase": "victory",
+        "stagesCleared": 30,
+        "kills": 1280,
+        "battleTime": 871.13,
+        "lowestHP": 81,
+        "endHP": 112,
+        "maxHP": 112,
+        "gifts": {
+          "edge": 5,
+          "haste": 4,
+          "fury": 4,
+          "life": 1,
+          "finish": 3,
+          "hasteE": 3,
+          "pulse": 1,
+          "shell": 3,
+          "spark": 1,
+          "reach": 3,
+          "echo": 1
+        },
+        "moves": [
+          "m:dive",
+          "s:strike",
+          "a:shot",
+          "r:orb",
+          "G:slam",
+          "G:rain",
+          "k:lunge",
+          "h:shot",
+          "H:fan",
+          "H:rain",
+          "f:dive",
+          "L:lunge",
+          "L:eclipse",
+          "L:slam",
+          "H:eclipse",
+          "L:quake",
+          "L:fan"
+        ],
+        "hits": {
+          "start": 1,
+          "swing": 750,
+          "hit": 1198,
+          "heavy": 621,
+          "skill": 192,
+          "wave": 191,
+          "combo": 141,
+          "clear": 29,
+          "shop": 57,
+          "choose": 29,
+          "dash": 101,
+          "rush": 96,
+          "jump": 34,
+          "arrow": 66,
+          "orb": 25,
+          "hurt": 81,
+          "warning": 28,
+          "slam": 6,
+          "phase": 6,
+          "impact": 86,
+          "bossDown": 6,
+          "victory": 1
+        },
+        "records": [
+          {
+            "room": 1,
+            "title": "熄灯码头",
+            "seconds": 8.6,
+            "defeated": 12,
+            "damageEvents": 0,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 24,
+            "chain": 21,
+            "purchased": [
+              1
+            ],
+            "gift": "edge"
+          },
+          {
+            "room": 2,
+            "title": "回音长阶",
+            "seconds": 16.98,
+            "defeated": 20,
+            "damageEvents": 0,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 40,
+            "chain": 32,
+            "purchased": [
+              1
+            ],
+            "gift": "haste"
+          },
+          {
+            "room": 3,
+            "title": "悬桥哨所",
+            "seconds": 21.87,
+            "defeated": 26,
+            "damageEvents": 2,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 68,
+            "chain": 39,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "fury"
+          },
+          {
+            "room": 4,
+            "title": "流星庭院",
+            "seconds": 23.32,
+            "defeated": 31,
+            "damageEvents": 5,
+            "startHP": 112,
+            "minHP": 96,
+            "endHP": 103,
+            "phase": "reward",
+            "coins": 74,
+            "chain": 39,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "life"
+          },
+          {
+            "room": 5,
+            "title": "沉钟门",
+            "seconds": 22.78,
+            "defeated": 21,
+            "damageEvents": 4,
+            "startHP": 103,
+            "minHP": 81,
+            "endHP": 104,
+            "phase": "reward",
+            "coins": 78,
+            "chain": 55,
+            "purchased": [
+              1,
+              2,
+              0
+            ],
+            "gift": "haste"
+          },
+          {
+            "room": 6,
+            "title": "逆流锚地",
+            "seconds": 22.6,
+            "defeated": 32,
+            "damageEvents": 0,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 66,
+            "chain": 55,
+            "purchased": [
+              1
+            ],
+            "gift": "edge"
+          },
+          {
+            "room": 7,
+            "title": "潮声书库",
+            "seconds": 30.05,
+            "defeated": 35,
+            "damageEvents": 5,
+            "startHP": 112,
+            "minHP": 104,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 106,
+            "chain": 55,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "edge"
+          },
+          {
+            "room": 8,
+            "title": "霜羽航道",
+            "seconds": 22.43,
+            "defeated": 38,
+            "damageEvents": 1,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 112,
+            "chain": 55,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "edge"
+          },
+          {
+            "room": 9,
+            "title": "沉船花园",
+            "seconds": 26.37,
+            "defeated": 42,
+            "damageEvents": 1,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 126,
+            "chain": 55,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "fury"
+          },
+          {
+            "room": 10,
+            "title": "断弦灯塔",
+            "seconds": 31.67,
+            "defeated": 31,
+            "damageEvents": 4,
+            "startHP": 112,
+            "minHP": 81,
+            "endHP": 104,
+            "phase": "reward",
+            "coins": 136,
+            "chain": 78,
+            "purchased": [
+              1,
+              2,
+              0
+            ],
+            "gift": "finish"
+          },
+          {
+            "room": 11,
+            "title": "余烬天井",
+            "seconds": 27.62,
+            "defeated": 38,
+            "damageEvents": 2,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 118,
+            "chain": 78,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "hasteE"
+          },
+          {
+            "room": 12,
+            "title": "碎镜拱门",
+            "seconds": 32.47,
+            "defeated": 45,
+            "damageEvents": 3,
+            "startHP": 112,
+            "minHP": 107,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 124,
+            "chain": 78,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "edge"
+          },
+          {
+            "room": 13,
+            "title": "归航墓地",
+            "seconds": 33.48,
+            "defeated": 45,
+            "damageEvents": 4,
+            "startHP": 112,
+            "minHP": 104,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 130,
+            "chain": 78,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "finish"
+          },
+          {
+            "room": 14,
+            "title": "最后一班船",
+            "seconds": 33.43,
+            "defeated": 48,
+            "damageEvents": 0,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 142,
+            "chain": 83,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "haste"
+          },
+          {
+            "room": 15,
+            "title": "黑日之心",
+            "seconds": 31.07,
+            "defeated": 36,
+            "damageEvents": 1,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 148,
+            "chain": 88,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "pulse"
+          },
+          {
+            "room": 16,
+            "title": "倒悬港",
+            "seconds": 25.75,
+            "defeated": 46,
+            "damageEvents": 1,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 156,
+            "chain": 88,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "finish"
+          },
+          {
+            "room": 17,
+            "title": "无主船坞",
+            "seconds": 30.63,
+            "defeated": 48,
+            "damageEvents": 2,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 154,
+            "chain": 88,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "fury"
+          },
+          {
+            "room": 18,
+            "title": "雨巷",
+            "seconds": 31.93,
+            "defeated": 50,
+            "damageEvents": 2,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 156,
+            "chain": 88,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "haste"
+          },
+          {
+            "room": 19,
+            "title": "旧船票",
+            "seconds": 35.65,
+            "defeated": 52,
+            "damageEvents": 3,
+            "startHP": 112,
+            "minHP": 107,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 162,
+            "chain": 93,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "fury"
+          },
+          {
+            "room": 20,
+            "title": "逆时钟楼",
+            "seconds": 37.68,
+            "defeated": 39,
+            "damageEvents": 4,
+            "startHP": 112,
+            "minHP": 102,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 160,
+            "chain": 99,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "shell"
+          },
+          {
+            "room": 21,
+            "title": "静水线",
+            "seconds": 38,
+            "defeated": 51,
+            "damageEvents": 4,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 164,
+            "chain": 104,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "shell"
+          },
+          {
+            "room": 22,
+            "title": "鲸骨礁",
+            "seconds": 40.13,
+            "defeated": 53,
+            "damageEvents": 5,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 158,
+            "chain": 104,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "spark"
+          },
+          {
+            "room": 23,
+            "title": "雾中来信",
+            "seconds": 38.55,
+            "defeated": 55,
+            "damageEvents": 4,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 156,
+            "chain": 113,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "shell"
+          },
+          {
+            "room": 24,
+            "title": "冻潮海峡",
+            "seconds": 45.32,
+            "defeated": 57,
+            "damageEvents": 2,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 158,
+            "chain": 113,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "reach"
+          },
+          {
+            "room": 25,
+            "title": "极夜灯室",
+            "seconds": 38.62,
+            "defeated": 44,
+            "damageEvents": 6,
+            "startHP": 112,
+            "minHP": 82,
+            "endHP": 105,
+            "phase": "reward",
+            "coins": 152,
+            "chain": 123,
+            "purchased": [
+              1,
+              2,
+              0
+            ],
+            "gift": "echo"
+          },
+          {
+            "room": 26,
+            "title": "余光航线",
+            "seconds": 36.63,
+            "defeated": 56,
+            "damageEvents": 4,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 116,
+            "chain": 128,
+            "purchased": [
+              1
+            ],
+            "gift": "reach"
+          },
+          {
+            "room": 27,
+            "title": "燃星暗礁",
+            "seconds": 39.93,
+            "defeated": 58,
+            "damageEvents": 4,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 178,
+            "chain": 155,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "hasteE"
+          },
+          {
+            "room": 28,
+            "title": "双生灯",
+            "seconds": 36.28,
+            "defeated": 60,
+            "damageEvents": 3,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 172,
+            "chain": 155,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "hasteE"
+          },
+          {
+            "room": 29,
+            "title": "归航之前",
+            "seconds": 39.62,
+            "defeated": 62,
+            "damageEvents": 3,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 170,
+            "chain": 177,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "reach"
+          },
+          {
+            "room": 30,
+            "title": "破晓之门",
+            "seconds": 40.52,
+            "defeated": 49,
+            "damageEvents": 2,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "victory",
+            "coins": 160,
+            "chain": 177
+          }
+        ]
+      }
+    },
+    "competent": {
+      "runs": 30,
+      "wins": 30,
+      "defeats": 0,
+      "timeouts": [],
+      "meanStagesCleared": 30,
+      "victorySeconds": {
+        "mean": 818.06,
+        "min": 757.88,
+        "max": 914.15
+      },
+      "damageEvents": {
+        "mean": 53.77,
+        "min": 39,
+        "max": 67
+      },
+      "minimumHP": {
+        "mean": 73.47,
+        "min": 31,
+        "max": 102
+      },
+      "failsByStage": {},
+      "averageStageSeconds": [
+        8.38,
+        15.72,
+        19.83,
+        22.47,
+        22.93,
+        22.32,
+        26.22,
+        24.82,
+        25.94,
+        32.68,
+        25.29,
+        28.31,
+        30.65,
+        30.6,
+        36.3,
+        28.24,
+        29.94,
+        31.15,
+        33.59,
+        36.29,
+        33.27,
+        32.76,
+        34.2,
+        34.68,
+        36.72,
+        34.1,
+        35.61,
+        37.24,
+        35.33,
+        42.67
+      ],
+      "bossAttackRuns": {
+        "G:slam": 30,
+        "G:quake": 28,
+        "H:fan": 30,
+        "H:rain": 30,
+        "L:lunge": 30,
+        "L:eclipse": 30,
+        "L:slam": 30
+      },
+      "typicalRun": {
+        "seed": 12821,
+        "profile": "competent",
+        "preferred": null,
+        "phase": "victory",
+        "stagesCleared": 30,
+        "kills": 1280,
+        "battleTime": 846.35,
+        "lowestHP": 52,
+        "endHP": 112,
+        "maxHP": 112,
+        "gifts": {
+          "haste": 4,
+          "edge": 5,
+          "finish": 3,
+          "fury": 4,
+          "shell": 2,
+          "hasteE": 4,
+          "spark": 1,
+          "life": 1,
+          "second": 1,
+          "pulse": 2,
+          "reach": 2
+        },
+        "moves": [
+          "r:orb",
+          "a:shot",
+          "m:dive",
+          "G:slam",
+          "G:rain",
+          "k:lunge",
+          "h:shot",
+          "s:strike",
+          "H:fan",
+          "H:rain",
+          "f:dive",
+          "L:lunge",
+          "L:eclipse",
+          "L:slam",
+          "H:eclipse",
+          "L:quake",
+          "L:fan"
+        ],
+        "hits": {
+          "start": 1,
+          "hit": 1223,
+          "skill": 218,
+          "wave": 191,
+          "swing": 682,
+          "combo": 142,
+          "heavy": 691,
+          "clear": 29,
+          "shop": 57,
+          "choose": 29,
+          "dash": 117,
+          "orb": 23,
+          "hurt": 67,
+          "arrow": 71,
+          "jump": 55,
+          "impact": 90,
+          "rush": 99,
+          "warning": 27,
+          "slam": 6,
+          "phase": 6,
+          "bossDown": 6,
+          "victory": 1
+        },
+        "records": [
+          {
+            "room": 1,
+            "title": "熄灯码头",
+            "seconds": 8.23,
+            "defeated": 12,
+            "damageEvents": 0,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 24,
+            "chain": 21,
+            "purchased": [
+              1
+            ],
+            "gift": "haste"
+          },
+          {
+            "room": 2,
+            "title": "回音长阶",
+            "seconds": 15.05,
+            "defeated": 20,
+            "damageEvents": 1,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 40,
+            "chain": 37,
+            "purchased": [
+              1
+            ],
+            "gift": "edge"
+          },
+          {
+            "room": 3,
+            "title": "悬桥哨所",
+            "seconds": 20.97,
+            "defeated": 26,
+            "damageEvents": 1,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 68,
+            "chain": 46,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "finish"
+          },
+          {
+            "room": 4,
+            "title": "流星庭院",
+            "seconds": 20.95,
+            "defeated": 31,
+            "damageEvents": 0,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 74,
+            "chain": 46,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "edge"
+          },
+          {
+            "room": 5,
+            "title": "沉钟门",
+            "seconds": 22,
+            "defeated": 21,
+            "damageEvents": 1,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 78,
+            "chain": 54,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "finish"
+          },
+          {
+            "room": 6,
+            "title": "逆流锚地",
+            "seconds": 21.82,
+            "defeated": 32,
+            "damageEvents": 0,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 86,
+            "chain": 54,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "haste"
+          },
+          {
+            "room": 7,
+            "title": "潮声书库",
+            "seconds": 22.25,
+            "defeated": 35,
+            "damageEvents": 2,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 86,
+            "chain": 54,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "finish"
+          },
+          {
+            "room": 8,
+            "title": "霜羽航道",
+            "seconds": 22.12,
+            "defeated": 38,
+            "damageEvents": 0,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 92,
+            "chain": 56,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "edge"
+          },
+          {
+            "room": 9,
+            "title": "沉船花园",
+            "seconds": 26.65,
+            "defeated": 42,
+            "damageEvents": 3,
+            "startHP": 112,
+            "minHP": 106,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 106,
+            "chain": 56,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "fury"
+          },
+          {
+            "room": 10,
+            "title": "断弦灯塔",
+            "seconds": 30.93,
+            "defeated": 31,
+            "damageEvents": 4,
+            "startHP": 112,
+            "minHP": 94,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 116,
+            "chain": 71,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "fury"
+          },
+          {
+            "room": 11,
+            "title": "余烬天井",
+            "seconds": 25.58,
+            "defeated": 38,
+            "damageEvents": 2,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 122,
+            "chain": 71,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "shell"
+          },
+          {
+            "room": 12,
+            "title": "碎镜拱门",
+            "seconds": 29.83,
+            "defeated": 45,
+            "damageEvents": 3,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 128,
+            "chain": 79,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "haste"
+          },
+          {
+            "room": 13,
+            "title": "归航墓地",
+            "seconds": 31.87,
+            "defeated": 45,
+            "damageEvents": 3,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 134,
+            "chain": 79,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "edge"
+          },
+          {
+            "room": 14,
+            "title": "最后一班船",
+            "seconds": 29.45,
+            "defeated": 48,
+            "damageEvents": 2,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 146,
+            "chain": 93,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "edge"
+          },
+          {
+            "room": 15,
+            "title": "黑日之心",
+            "seconds": 32.47,
+            "defeated": 36,
+            "damageEvents": 2,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 152,
+            "chain": 93,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "hasteE"
+          },
+          {
+            "room": 16,
+            "title": "倒悬港",
+            "seconds": 29.68,
+            "defeated": 46,
+            "damageEvents": 0,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 160,
+            "chain": 93,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "fury"
+          },
+          {
+            "room": 17,
+            "title": "无主船坞",
+            "seconds": 30.48,
+            "defeated": 48,
+            "damageEvents": 1,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 158,
+            "chain": 93,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "haste"
+          },
+          {
+            "room": 18,
+            "title": "雨巷",
+            "seconds": 31.17,
+            "defeated": 50,
+            "damageEvents": 2,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 160,
+            "chain": 93,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "spark"
+          },
+          {
+            "room": 19,
+            "title": "旧船票",
+            "seconds": 39.78,
+            "defeated": 52,
+            "damageEvents": 4,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 166,
+            "chain": 93,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "life"
+          },
+          {
+            "room": 20,
+            "title": "逆时钟楼",
+            "seconds": 36.12,
+            "defeated": 39,
+            "damageEvents": 4,
+            "startHP": 112,
+            "minHP": 84,
+            "endHP": 107,
+            "phase": "reward",
+            "coins": 164,
+            "chain": 107,
+            "purchased": [
+              1,
+              2,
+              0
+            ],
+            "gift": "fury"
+          },
+          {
+            "room": 21,
+            "title": "静水线",
+            "seconds": 37.08,
+            "defeated": 51,
+            "damageEvents": 4,
+            "startHP": 112,
+            "minHP": 108,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 136,
+            "chain": 107,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "second"
+          },
+          {
+            "room": 22,
+            "title": "鲸骨礁",
+            "seconds": 37.32,
+            "defeated": 53,
+            "damageEvents": 3,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 130,
+            "chain": 112,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "shell"
+          },
+          {
+            "room": 23,
+            "title": "雾中来信",
+            "seconds": 38.57,
+            "defeated": 55,
+            "damageEvents": 1,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 128,
+            "chain": 112,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "pulse"
+          },
+          {
+            "room": 24,
+            "title": "冻潮海峡",
+            "seconds": 36.73,
+            "defeated": 57,
+            "damageEvents": 4,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 130,
+            "chain": 117,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "hasteE"
+          },
+          {
+            "room": 25,
+            "title": "极夜灯室",
+            "seconds": 41.63,
+            "defeated": 44,
+            "damageEvents": 8,
+            "startHP": 112,
+            "minHP": 52,
+            "endHP": 75,
+            "phase": "reward",
+            "coins": 124,
+            "chain": 125,
+            "purchased": [
+              0,
+              1
+            ],
+            "gift": "hasteE"
+          },
+          {
+            "room": 26,
+            "title": "余光航线",
+            "seconds": 41.6,
+            "defeated": 56,
+            "damageEvents": 2,
+            "startHP": 103,
+            "minHP": 103,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 152,
+            "chain": 139,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "reach"
+          },
+          {
+            "room": 27,
+            "title": "燃星暗礁",
+            "seconds": 37.53,
+            "defeated": 58,
+            "damageEvents": 3,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 142,
+            "chain": 140,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "reach"
+          },
+          {
+            "room": 28,
+            "title": "双生灯",
+            "seconds": 38.53,
+            "defeated": 60,
+            "damageEvents": 3,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 136,
+            "chain": 156,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "pulse"
+          },
+          {
+            "room": 29,
+            "title": "归航之前",
+            "seconds": 36.57,
+            "defeated": 62,
+            "damageEvents": 1,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "reward",
+            "coins": 134,
+            "chain": 156,
+            "purchased": [
+              1,
+              2
+            ],
+            "gift": "hasteE"
+          },
+          {
+            "room": 30,
+            "title": "破晓之门",
+            "seconds": 43.92,
+            "defeated": 49,
+            "damageEvents": 3,
+            "startHP": 112,
+            "minHP": 112,
+            "endHP": 112,
+            "phase": "victory",
+            "coins": 124,
+            "chain": 166
+          }
+        ]
+      }
+    }
+  },
+  "observer": {
+    "seed": 117803,
+    "profile": "competent",
+    "preferred": null,
+    "phase": "victory",
+    "stagesCleared": 30,
+    "kills": 1280,
+    "battleTime": 843.17,
+    "lowestHP": 26,
+    "endHP": 27,
+    "maxHP": 112,
+    "gifts": {
+      "finish": 3,
+      "haste": 4,
+      "fury": 4,
+      "echo": 2,
+      "pulse": 3,
+      "edge": 5,
+      "life": 1,
+      "shell": 3,
+      "second": 1,
+      "reach": 3
+    },
+    "moves": [
+      "r:orb",
+      "m:dive",
+      "a:shot",
+      "G:slam",
+      "G:rain",
+      "G:quake",
+      "k:lunge",
+      "h:shot",
+      "H:fan",
+      "H:rain",
+      "s:strike",
+      "f:dive",
+      "L:lunge",
+      "L:eclipse",
+      "L:slam",
+      "L:fan",
+      "G:lunge",
+      "H:eclipse",
+      "L:quake"
+    ],
+    "hits": {
+      "start": 1,
+      "hit": 1222,
+      "skill": 136,
+      "wave": 191,
+      "swing": 635,
+      "combo": 146,
+      "heavy": 677,
+      "clear": 29,
+      "shop": 57,
+      "choose": 29,
+      "dash": 116,
+      "orb": 20,
+      "rush": 90,
+      "arrow": 63,
+      "jump": 54,
+      "hurt": 72,
+      "impact": 98,
+      "warning": 43,
+      "slam": 12,
+      "phase": 6,
+      "bossDown": 6,
+      "victory": 1
+    },
+    "records": [
+      {
+        "room": 1,
+        "title": "熄灯码头",
+        "seconds": 8.2,
+        "defeated": 12,
+        "damageEvents": 0,
+        "startHP": 112,
+        "minHP": 112,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 24,
+        "chain": 20,
+        "purchased": [
+          1
+        ],
+        "gift": "finish"
+      },
+      {
+        "room": 2,
+        "title": "回音长阶",
+        "seconds": 15.47,
+        "defeated": 20,
+        "damageEvents": 0,
+        "startHP": 112,
+        "minHP": 112,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 40,
+        "chain": 30,
+        "purchased": [
+          1
+        ],
+        "gift": "haste"
+      },
+      {
+        "room": 3,
+        "title": "悬桥哨所",
+        "seconds": 19.8,
+        "defeated": 26,
+        "damageEvents": 1,
+        "startHP": 112,
+        "minHP": 112,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 68,
+        "chain": 44,
+        "purchased": [
+          1,
+          2
+        ],
+        "gift": "haste"
+      },
+      {
+        "room": 4,
+        "title": "流星庭院",
+        "seconds": 20.55,
+        "defeated": 31,
+        "damageEvents": 1,
+        "startHP": 112,
+        "minHP": 112,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 74,
+        "chain": 44,
+        "purchased": [
+          1,
+          2
+        ],
+        "gift": "fury"
+      },
+      {
+        "room": 5,
+        "title": "沉钟门",
+        "seconds": 26.12,
+        "defeated": 21,
+        "damageEvents": 2,
+        "startHP": 112,
+        "minHP": 109,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 78,
+        "chain": 44,
+        "purchased": [
+          1,
+          2
+        ],
+        "gift": "fury"
+      },
+      {
+        "room": 6,
+        "title": "逆流锚地",
+        "seconds": 21.98,
+        "defeated": 32,
+        "damageEvents": 0,
+        "startHP": 112,
+        "minHP": 112,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 86,
+        "chain": 50,
+        "purchased": [
+          1,
+          2
+        ],
+        "gift": "echo"
+      },
+      {
+        "room": 7,
+        "title": "潮声书库",
+        "seconds": 25.58,
+        "defeated": 35,
+        "damageEvents": 1,
+        "startHP": 112,
+        "minHP": 112,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 86,
+        "chain": 50,
+        "purchased": [
+          1,
+          2
+        ],
+        "gift": "pulse"
+      },
+      {
+        "room": 8,
+        "title": "霜羽航道",
+        "seconds": 25.8,
+        "defeated": 38,
+        "damageEvents": 3,
+        "startHP": 112,
+        "minHP": 112,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 92,
+        "chain": 66,
+        "purchased": [
+          1,
+          2
+        ],
+        "gift": "edge"
+      },
+      {
+        "room": 9,
+        "title": "沉船花园",
+        "seconds": 27.15,
+        "defeated": 42,
+        "damageEvents": 1,
+        "startHP": 112,
+        "minHP": 112,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 106,
+        "chain": 71,
+        "purchased": [
+          1,
+          2
+        ],
+        "gift": "fury"
+      },
+      {
+        "room": 10,
+        "title": "断弦灯塔",
+        "seconds": 36.7,
+        "defeated": 31,
+        "damageEvents": 6,
+        "startHP": 112,
+        "minHP": 53,
+        "endHP": 75,
+        "phase": "reward",
+        "coins": 116,
+        "chain": 71,
+        "purchased": [
+          0,
+          1,
+          2
+        ],
+        "gift": "edge"
+      },
+      {
+        "room": 11,
+        "title": "余烬天井",
+        "seconds": 28.48,
+        "defeated": 38,
+        "damageEvents": 2,
+        "startHP": 103,
+        "minHP": 103,
+        "endHP": 110,
+        "phase": "reward",
+        "coins": 98,
+        "chain": 71,
+        "purchased": [
+          1,
+          2
+        ],
+        "gift": "haste"
+      },
+      {
+        "room": 12,
+        "title": "碎镜拱门",
+        "seconds": 28.68,
+        "defeated": 45,
+        "damageEvents": 2,
+        "startHP": 110,
+        "minHP": 110,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 104,
+        "chain": 76,
+        "purchased": [
+          1,
+          2
+        ],
+        "gift": "finish"
+      },
+      {
+        "room": 13,
+        "title": "归航墓地",
+        "seconds": 27.3,
+        "defeated": 45,
+        "damageEvents": 3,
+        "startHP": 112,
+        "minHP": 109,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 110,
+        "chain": 77,
+        "purchased": [
+          1,
+          2
+        ],
+        "gift": "finish"
+      },
+      {
+        "room": 14,
+        "title": "最后一班船",
+        "seconds": 29.52,
+        "defeated": 48,
+        "damageEvents": 2,
+        "startHP": 112,
+        "minHP": 112,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 122,
+        "chain": 87,
+        "purchased": [
+          1,
+          2
+        ],
+        "gift": "fury"
+      },
+      {
+        "room": 15,
+        "title": "黑日之心",
+        "seconds": 38.28,
+        "defeated": 36,
+        "damageEvents": 4,
+        "startHP": 112,
+        "minHP": 74,
+        "endHP": 96,
+        "phase": "reward",
+        "coins": 128,
+        "chain": 87,
+        "purchased": [
+          1,
+          2,
+          0
+        ],
+        "gift": "haste"
+      },
+      {
+        "room": 16,
+        "title": "倒悬港",
+        "seconds": 27.38,
+        "defeated": 46,
+        "damageEvents": 1,
+        "startHP": 112,
+        "minHP": 112,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 108,
+        "chain": 87,
+        "purchased": [
+          1,
+          2
+        ],
+        "gift": "life"
+      },
+      {
+        "room": 17,
+        "title": "无主船坞",
+        "seconds": 30.12,
+        "defeated": 48,
+        "damageEvents": 3,
+        "startHP": 112,
+        "minHP": 108,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 106,
+        "chain": 87,
+        "purchased": [
+          1,
+          2
+        ],
+        "gift": "pulse"
+      },
+      {
+        "room": 18,
+        "title": "雨巷",
+        "seconds": 29.85,
+        "defeated": 50,
+        "damageEvents": 1,
+        "startHP": 112,
+        "minHP": 112,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 108,
+        "chain": 100,
+        "purchased": [
+          1,
+          2
+        ],
+        "gift": "edge"
+      },
+      {
+        "room": 19,
+        "title": "旧船票",
+        "seconds": 35.05,
+        "defeated": 52,
+        "damageEvents": 0,
+        "startHP": 112,
+        "minHP": 112,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 114,
+        "chain": 100,
+        "purchased": [
+          1,
+          2
+        ],
+        "gift": "edge"
+      },
+      {
+        "room": 20,
+        "title": "逆时钟楼",
+        "seconds": 40.53,
+        "defeated": 39,
+        "damageEvents": 3,
+        "startHP": 112,
+        "minHP": 77,
+        "endHP": 100,
+        "phase": "reward",
+        "coins": 112,
+        "chain": 100,
+        "purchased": [
+          1,
+          2
+        ],
+        "gift": "edge"
+      },
+      {
+        "room": 21,
+        "title": "静水线",
+        "seconds": 29.97,
+        "defeated": 51,
+        "damageEvents": 4,
+        "startHP": 100,
+        "minHP": 100,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 116,
+        "chain": 100,
+        "purchased": [
+          1,
+          2
+        ],
+        "gift": "shell"
+      },
+      {
+        "room": 22,
+        "title": "鲸骨礁",
+        "seconds": 34,
+        "defeated": 53,
+        "damageEvents": 2,
+        "startHP": 112,
+        "minHP": 112,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 110,
+        "chain": 100,
+        "purchased": [
+          1
+        ],
+        "gift": "second"
+      },
+      {
+        "room": 23,
+        "title": "雾中来信",
+        "seconds": 37.75,
+        "defeated": 55,
+        "damageEvents": 4,
+        "startHP": 112,
+        "minHP": 112,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 172,
+        "chain": 100,
+        "purchased": [
+          1,
+          2
+        ],
+        "gift": "pulse"
+      },
+      {
+        "room": 24,
+        "title": "冻潮海峡",
+        "seconds": 35.7,
+        "defeated": 57,
+        "damageEvents": 1,
+        "startHP": 112,
+        "minHP": 112,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 174,
+        "chain": 114,
+        "purchased": [
+          1,
+          2
+        ],
+        "gift": "echo"
+      },
+      {
+        "room": 25,
+        "title": "极夜灯室",
+        "seconds": 42.57,
+        "defeated": 44,
+        "damageEvents": 7,
+        "startHP": 112,
+        "minHP": 42,
+        "endHP": 65,
+        "phase": "reward",
+        "coins": 168,
+        "chain": 114,
+        "purchased": [
+          0,
+          1,
+          2
+        ],
+        "gift": "shell"
+      },
+      {
+        "room": 26,
+        "title": "余光航线",
+        "seconds": 36.43,
+        "defeated": 56,
+        "damageEvents": 4,
+        "startHP": 93,
+        "minHP": 93,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 132,
+        "chain": 114,
+        "purchased": [
+          1,
+          2
+        ],
+        "gift": "reach"
+      },
+      {
+        "room": 27,
+        "title": "燃星暗礁",
+        "seconds": 35.75,
+        "defeated": 58,
+        "damageEvents": 1,
+        "startHP": 112,
+        "minHP": 112,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 122,
+        "chain": 121,
+        "purchased": [
+          1
+        ],
+        "gift": "shell"
+      },
+      {
+        "room": 28,
+        "title": "双生灯",
+        "seconds": 37.52,
+        "defeated": 60,
+        "damageEvents": 3,
+        "startHP": 112,
+        "minHP": 112,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 188,
+        "chain": 142,
+        "purchased": [
+          1,
+          2
+        ],
+        "gift": "reach"
+      },
+      {
+        "room": 29,
+        "title": "归航之前",
+        "seconds": 34.37,
+        "defeated": 62,
+        "damageEvents": 2,
+        "startHP": 112,
+        "minHP": 112,
+        "endHP": 112,
+        "phase": "reward",
+        "coins": 186,
+        "chain": 142,
+        "purchased": [
+          1,
+          2
+        ],
+        "gift": "reach"
+      },
+      {
+        "room": 30,
+        "title": "破晓之门",
+        "seconds": 49.98,
+        "defeated": 49,
+        "damageEvents": 8,
+        "startHP": 112,
+        "minHP": 26,
+        "endHP": 27,
+        "phase": "victory",
+        "coins": 176,
+        "chain": 142
+      }
+    ]
+  }
+}

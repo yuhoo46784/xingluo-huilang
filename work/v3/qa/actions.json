@@ -1,0 +1,130 @@
+{
+  "steps": [
+    {
+      "name": "strike-score-0",
+      "scene": "feed",
+      "target": "strike.png",
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "score.png"
+      },
+      "id": "strike-score-0"
+    },
+    {
+      "name": "log-back-1",
+      "scene": "detail",
+      "target": "log.png",
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "back.png"
+      },
+      "id": "log-back-1"
+    },
+    {
+      "name": "prev-thirty-2",
+      "scene": "detail",
+      "target": "prev.png",
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "thirty.png"
+      },
+      "id": "prev-thirty-2"
+    },
+    {
+      "name": "back-go-3",
+      "scene": "detail",
+      "target": "back.png",
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "go.png"
+      },
+      "id": "back-go-3"
+    },
+    {
+      "name": "go-slash-4",
+      "scene": "detail",
+      "target": "go.png",
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "fight.png"
+      },
+      "id": "go-slash-4"
+    },
+    {
+      "name": "pause-leave-5",
+      "scene": "detail",
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "leave.png"
+      },
+      "id": "pause-leave-5",
+      "canvas_point": {
+        "x": 0.9,
+        "y": 0.31
+      }
+    },
+    {
+      "name": "resume-slash-6",
+      "scene": "detail",
+      "target": "resume.png",
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "fight.png"
+      },
+      "id": "resume-slash-6"
+    },
+    {
+      "name": "pause-leave-7",
+      "scene": "detail",
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "leave.png"
+      },
+      "id": "pause-leave-7",
+      "canvas_point": {
+        "x": 0.9,
+        "y": 0.31
+      }
+    },
+    {
+      "name": "leave-confirm-8",
+      "scene": "detail",
+      "target": "leave.png",
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "confirm.png"
+      },
+      "id": "leave-confirm-8"
+    },
+    {
+      "name": "confirm-go-9",
+      "scene": "detail",
+      "target": "confirm.png",
+      "gesture": {
+        "type": "tap"
+      },
+      "expect": {
+        "appear": "go.png"
+      },
+      "id": "confirm-go-9"
+    }
+  ]
+}

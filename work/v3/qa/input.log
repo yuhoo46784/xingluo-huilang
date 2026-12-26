@@ -1,0 +1,9 @@
+PASS desktop jump, landing, dash, move
+desktop rows [ 2, 3, 4, 5, 6 ] combo true cast true moving attack true
+PASS desktop combo, skill, shop, shield, stage 2, exit
+PASS landscape jump, landing, dash, move
+landscape rows [ 3, 4, 6, 5 ] combo true cast true moving attack true
+PASS landscape combo, skill, shop, shield, stage 2, exit
+PASS portrait jump, landing, dash, move
+portrait rows [ 3, 4, 6, 5 ] combo true cast true moving attack true
+PASS portrait combo, skill, shop, shield, stage 2, exit

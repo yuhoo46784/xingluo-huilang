@@ -1,0 +1,32 @@
+{
+  waves: 221,
+  bossHP: [ 1560, 2950, 5200, 6900, 8700, 11500 ],
+  maxWave: 7,
+  positions: 4529,
+  gains: [ 1, 4, 1, 0, 1 ],
+  mages: 130,
+  projectiles: [ 1, 3 ],
+  stops: [ 1, 1, 2 ],
+  shop: true,
+  platforms: true,
+  healthById: {
+    s: { stage: 29, hp: 283 },
+    m: { stage: 27, hp: 179 },
+    r: { stage: 29, hp: 320 },
+    a: { stage: 26, hp: 213 },
+    G: { stage: 19, hp: 6900 },
+    k: { stage: 29, hp: 481 },
+    h: { stage: 29, hp: 357 },
+    H: { stage: 24, hp: 8700 },
+    f: { stage: 29, hp: 296 },
+    L: { stage: 29, hp: 11500 }
+  },
+  save: {
+    version: 2,
+    memories: 1073741823,
+    best: 30,
+    wins: 1,
+    firstWin: 900,
+    previewBest: 4
+  }
+}
